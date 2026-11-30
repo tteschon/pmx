@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.11"
 resolution-markers = [
     "python_full_version >= '3.14' and sys_platform == 'win32'",
@@ -964,7 +964,7 @@ wheels = [
 
 [[package]]
 name = "pm4py"
-version = "2.7.23.11"
+version = "2.7.23.15"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cvxopt", marker = "python_full_version < '3.15'" },
@@ -980,9 +980,9 @@ dependencies = [
     { name = "scipy", version = "1.18.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
     { name = "tqdm" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ba/80/fb508055900048c6210bfbb80c67d67d5df16564df243edd901a709e4d23/pm4py-2.7.23.11.tar.gz", hash = "sha256:daf30bb678aea4d716e1adf93bc7b91f762aea79dcf73be5553708776ad351df", size = 1189561, upload-time = "2026-10-15T11:04:11.622Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/67/a7/70b900c277647cd8cc930826791d9c6873c66a4d094eaff21f50f738f655/pm4py-2.7.23.15.tar.gz", hash = "sha256:ac5f49a7fd2b8687bbc43ed82eae7b2a46a93e575e992c88a7e3dd0075907382", size = 1239723, upload-time = "2026-11-24T10:35:29.157Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/20/66/ce324bebe4dc63538ecff0f4ed118d942e8bea8148dadb76bb551b48346f/pm4py-2.7.23.11-py3-none-any.whl", hash = "sha256:9b7fa53d5ab352b116d10dc9d9033239785be9ada420a8ff9d7da5fa85bad3c8", size = 2670932, upload-time = "2026-10-15T11:04:05.938Z" },
+    { url = "https://files.pythonhosted.org/packages/d6/5e/0a455edc9fd027a60481f2662f1ee76176bb738e4b9628543299a8490483/pm4py-2.7.23.15-py3-none-any.whl", hash = "sha256:6bc2a053dab98e555b33b6d2ba966972bfcadace7b75bb7afaf788a846ff7139", size = 2745562, upload-time = "2026-11-24T10:35:22.994Z" },
 ]
 
 [[package]]
