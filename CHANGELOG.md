@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.2.2] - 2026-12-31
+
+Fixes a crash when filtering variants on CSV logs. That is the only change to
+how the installed package behaves; the removals below were never part of it.
+
 ### Fixed
 
 - `--top-variants` and `--min-coverage` no longer crash on CSV logs when
@@ -114,6 +119,7 @@ First public release.
   which is AGPL v3. See the Licensing section of the README before
   distributing this or putting it behind a network service.
 
-[Unreleased]: https://github.com/tteschon/pmx/compare/v0.2.1...HEAD
+[Unreleased]: https://github.com/tteschon/pmx/compare/v0.2.2...HEAD
+[0.2.2]: https://github.com/tteschon/pmx/compare/v0.2.1...v0.2.2
 [0.2.1]: https://github.com/tteschon/pmx/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/tteschon/pmx/releases/tag/v0.2.0
