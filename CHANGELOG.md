@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Fixed
+
+- `--top-variants` and `--min-coverage` no longer crash on CSV logs when
+  pyarrow is installed in the same environment. CSV logs now load their case
+  and activity columns with the same type XES logs do.
+
 ### Removed
 
 - The `dashboard/` web page. pmx is a command-line tool; the dashboard

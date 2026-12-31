@@ -90,6 +90,11 @@ def read_log(
             activity_key=columns.activity,
             timestamp_key=columns.timestamp,
         )
+        # format_dataframe casts these two to pandas' "string" dtype, where
+        # read_xes leaves them as plain str. With pyarrow installed, "string"
+        # is Arrow-backed and pm4py's variant filter crashes on it, so give
+        # CSV logs the dtype XES logs already have.
+        frame = frame.astype({DEFAULT_CASE_ID: str, DEFAULT_ACTIVITY: str})
 
     if not isinstance(frame, pd.DataFrame):
         frame = pm4py.convert_to_dataframe(frame)
