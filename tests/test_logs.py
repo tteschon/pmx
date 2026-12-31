@@ -43,6 +43,22 @@ def test_reads_csv_with_mapped_columns(csv_log: Path) -> None:
     assert len(log.frame) == 15
 
 
+def test_csv_and_xes_logs_share_key_dtypes(csv_log: Path, xes_log: Path) -> None:
+    # A CSV log whose keys are pandas' "string" dtype crashes pm4py's variant
+    # filter, but only when pyarrow is installed -- which it is not here.
+    # Comparing dtypes catches that without needing pyarrow.
+    csv = read_log(
+        csv_log,
+        columns=ColumnMap(
+            case_id="Case ID", activity="Activity", timestamp="Timestamp"
+        ),
+    )
+    xes = read_log(xes_log)
+
+    for column in (DEFAULT_CASE_ID, DEFAULT_ACTIVITY):
+        assert csv.frame[column].dtype == xes.frame[column].dtype
+
+
 def test_missing_file_is_a_log_error(tmp_path: Path) -> None:
     with pytest.raises(LogError, match="no such file"):
         read_log(tmp_path / "absent.xes")
